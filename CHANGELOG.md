@@ -1,3 +1,9 @@
+## [3.1.15](https://github.com/rvagg/mkfiletree/compare/v3.1.14...v3.1.15) (2026-12-02)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#27](https://github.com/rvagg/mkfiletree/issues/27)) ([4da5690](https://github.com/rvagg/mkfiletree/commit/4da569029961f6e8eec6810aaf4977d9c27991f3))
+
 ## [3.1.14](https://github.com/rvagg/mkfiletree/compare/v3.1.13...v3.1.14) (2026-11-02)
 
 ### Trivial Changes
